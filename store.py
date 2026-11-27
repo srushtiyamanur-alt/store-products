@@ -1,5 +1,5 @@
 products = {}
-items = ["Shoes", "Clothes", "Smartphone", "Smart Watch", "Bluetooth Speaker"]
+items = ["Shoes", "Clothes", "Smartphone", "Smart Watch", "Bluetooth Speaker","earpods"]
 
 for item in items:
     price = float(input(f"Enter price for {item}: "))
